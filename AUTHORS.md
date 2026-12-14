@@ -1,7 +1,6 @@
 # Authors and contributors
 
-Virtual SEM (the SEM simulator `index.html`, the twin server and the `semtwin` client) is open source.
-Source code and history: <https://github.com/daguiam/virtual-instruments-SEM>
+Virtual SEM: the SEM simulator `index.html`, the twin server and the `semtwin` client.
 
 This file is part of the attribution of the project. If you redistribute the project or a modified version of it,
 in whole or in part (also the single file `index.html` on its own), keep this list and the attribution notice at the
@@ -21,12 +20,12 @@ or group in the same pull request as your change (or in your own copy, if you di
 
 | Name | Affiliation | Contribution | Since |
 |---|---|---|---|
-| *(your name here)* | | | |
+| Boris N. Slautin | Institute for Advanced Materials and Manufacturing (IAMM), The University of Tennessee, Knoxville, USA | Testing of the server, the GPU workers and the challenges for the Microscopy Hackathon 3 | 2026 |
 
 ## Derived versions
 
 If you maintain an adapted version (for another institute, course or instrument), list it here by pull request so
-that users can find it, and keep the "Based on" line in your copy pointing to the repository above.
+that users can find it, and keep the "Based on" line in your copy.
 
 | Version | Maintainer | Where |
 |---|---|---|

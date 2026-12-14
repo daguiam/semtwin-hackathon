@@ -1,0 +1,13 @@
+# semtwin
+
+> Python client of the Virtual SEM digital twin, for the players of the Microscopy Hackathon 3. The simulator and the challenges run on the competition server; this repository has only the client and examples.
+
+Install: `pip install "semtwin[mcp,gym] @ git+https://github.com/daguiam/semtwin-hackathon"`. Read the key from `SEMTWIN_KEY` and the address from `SEMTWIN_URL`; never write the key to a file. SI units on every call. In scored challenges the automatic procedures are locked; each try uses a new seed.
+
+- [README.md](README.md): what the package does, install, register, play a challenge, rules.
+- [AGENTS.md](AGENTS.md): rules and workflow for AI agents and coding assistants.
+- [semtwin/__init__.py](semtwin/__init__.py): `Client`, `Session`, `TwinError`.
+- [semtwin/gym.py](semtwin/gym.py): Gymnasium environment `TwinEnv`.
+- [semtwin/mcp.py](semtwin/mcp.py): MCP server `semtwin-mcp` with the workflow in its instructions.
+- [examples/README.md](examples/README.md): the example scripts and notebooks.
+- Server pages: `<server>/guide` (player guide), `<server>/docs` (HTTP reference).

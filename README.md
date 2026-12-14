@@ -90,7 +90,7 @@ export SEMTWIN_KEY=<your key>
 python examples/01_quickstart.py
 ```
 
-See `examples/README.md` for the list.
+See `examples/README.md` for the list. AI agents and coding assistants: read `AGENTS.md` (also `llms.txt`).
 
 ## Rules and fair play
 
