@@ -1,0 +1,28 @@
+Virtual SEM: an interactive scanning electron microscope simulator and digital twin
+(the simulator index.html, the twin server and the semtwin client)
+
+Original work by Diogo Aguiam and Joana Santos, INL - International Iberian Nanotechnology
+Laboratory, Braga, Portugal.
+
+Source code and documentation: https://github.com/daguiam/virtual-instruments-SEM
+
+Open source under the licence in the file LICENSE.
+
+Attribution terms
+
+1. Keep this notice, the file AUTHORS.md and the notice at the top of index.html in every copy and
+   in every modified version. This also applies when only index.html is distributed.
+2. Keep the author attribution and the link to the repository visible in the user interface (the
+   About dialog and the page footer of the simulator, the footer of the server pages), at least as
+   prominently as in the original.
+3. Mark modified versions as changed. State who changed them, the institution, the date and what
+   was changed, in the "Modified versions" list at the top of index.html and in AUTHORS.md. Put
+   this next to the original attribution and never instead of it.
+4. Names and logos. You get no right to use the name or the logo of INL, except to reproduce this
+   attribution. Replace or remove the INL logo in modified versions. Nothing here means that INL
+   or the authors endorse a modified version.
+5. Third-party software is listed in THIRD_PARTY.md, with its licences. This software comes with
+   no warranty; see LICENSE.
+
+The licence text in LICENSE governs; when the final licence is one that allows additional
+attribution terms, these are those terms.

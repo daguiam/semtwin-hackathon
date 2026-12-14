@@ -1,0 +1,29 @@
+# SPDX-License-Identifier: CECILL-B
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "semtwin"
+version = "0.3.0"
+description = "Python client for the SEM digital-twin server"
+license = "CECILL-B"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "Diogo Aguiam" }, { name = "Joana Santos" }]
+requires-python = ">=3.10"
+dependencies = ["httpx>=0.27", "numpy>=1.26", "pillow>=10", "websockets>=13"]
+
+[project.optional-dependencies]
+mcp = ["mcp>=2.3,<3"]
+gym = ["gymnasium>=1.0"]
+
+[project.urls]
+Homepage = "https://github.com/daguiam/semtwin-hackathon"
+Repository = "https://github.com/daguiam/semtwin-hackathon"
+Issues = "https://github.com/daguiam/semtwin-hackathon/issues"
+
+[project.scripts]
+semtwin-mcp = "semtwin.mcp:main"
+
+[tool.setuptools]
+packages = ["semtwin"]
