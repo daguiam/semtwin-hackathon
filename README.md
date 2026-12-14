@@ -59,7 +59,7 @@ print("team code:", reg.team_code)
 import os
 from semtwin import Client
 
-c = Client(os.environ["SEMTWIN_URL"], os.environ["SEMTWIN_KEY"])
+c = Client(os.environ["SEMTWIN_URL"], os.environ["SEMTWIN_KEY"])   # the key is a text; use str(key) if you have the object from register
 for ch in c.challenges():
     print(ch["id"], ch["status"], ch["title"])
 
@@ -77,7 +77,10 @@ print(result)
   focus and correct the astigmatism itself.
 - Each try of a challenge uses a new seed. After a restart, the sample is different, so you cannot use a remembered
   answer.
-- The score falls with the instrument time that you use. Simulated time passes only when you acquire images or wait.
+- The score falls with the time that you use. By default the server counts wall-clock time from the start of the
+  run, so thinking time counts. The microscope's own clock moves only when you acquire images or `wait`: for
+  example, the pump-down needs `wait`.
+- A challenge usually starts pumped with the beam on. Read the state before you pump or switch the beam on.
 - A sandbox session (`c.session()`) has no score and no locks. Use it to develop your method.
 
 The full description of every call, field and error is on the server: `https://<server>/docs`.

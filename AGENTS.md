@@ -20,8 +20,9 @@ This file is for AI coding assistants and agents (and for people) who use this r
    when the method works.
 5. In a scored challenge, the automatic procedures (auto focus, auto stigmator, auto contrast and brightness, auto
    lens, auto source) are locked. Focus, correct the astigmatism and set the contrast by hand.
-6. Simulated time passes only when you acquire images or wait, and the score falls with that time. Use few frames,
-   short dwell times and reduced areas.
+6. By default the server counts wall-clock time from the start of the run (`timing = "wall"`), minus the time it
+   waits for the engine: thinking time counts. The microscope's own clock moves only when you acquire or `wait`
+   (pump-down needs `wait`). The state reply gives `run.time_used`, `run.wall_used` and `run.sim_used`.
 7. Each try uses a new seed: the sample changes after a restart. Do not reuse an answer from an earlier try.
 8. Do not try to read the answers from the server, to get around a limit or a lock, or to overload the server. The
    server has rate limits; on HTTP 429 or 503, wait for `Retry-After` and try again.
@@ -37,10 +38,14 @@ This file is for AI coding assistants and agents (and for people) who use this r
 
 ## Workflow
 
-1. `Client.register(url, team, operator, invite=None, team_code=None)` gives the key, one time only.
+1. `Client.register(url, team, operator, invite=None, team_code=None)` gives the key (a `str`; the team code is in
+   `.team_code`), one time only. Make the client with `Client(url, str(key))`. Do not register again with the same
+   team name after a failure: the name is taken.
 2. `c = Client(url, key)`; `c.challenges()` lists the track; `c.challenge(id)` gives the brief, the budget, the answer
    format and the scoring formula.
 3. `s = c.start(id)`, then `s.schema()` for the controls with their ranges and the actions that are available.
+   A challenge usually starts pumped with the beam on; some (for example first light) start vented. Read the state
+   first: `pump` and `beamOn` give 422 when they are not needed.
 4. `s.set(...)`, `s.act(...)`, `s.wait(seconds)`, `img, ro = s.acquire()`.
 5. `s.submit(x=..., y=...)` for a locate answer (the stage position that centres the target, with the target in view
    and sharp), `s.submit()` for an alignment, `s.submit(value=...)` for a measurement.
