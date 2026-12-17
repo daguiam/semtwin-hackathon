@@ -95,6 +95,11 @@ python examples/01_quickstart.py
 
 See `examples/README.md` for the list. AI agents and coding assistants: read `AGENTS.md` (also `llms.txt`).
 
+## Feedback
+
+Tell us what worked, what failed, and your tips for the Virtual SEM challenges. The form takes about two minutes, and
+every question is optional: [Virtual SEM challenges: quick feedback](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=IlVbNROZt0SWYNPjmtX2ep_fdefPhzRAnKivtbZ7MSdUNDdDSlRWQ0lOWkJFSk4yMUJOQ1cxQVpNOS4u)
+
 ## Rules and fair play
 
 - One key for each person. Do not share your key.
